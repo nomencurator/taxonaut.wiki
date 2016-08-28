@@ -3,7 +3,7 @@ Taxonaut is a Java application software navigating biological name usages and th
 
 # Quick start
 ## How to run Taxonaut
-The jar file provided is an executable jar file.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
+[An executable jar file](https://github.com/jmsytow/taxonaut/releases/download/v3.1.2/Taxonaut-3.1.2-jar-with-dependencies.jar) of [current version](https://github.com/jmsytow/taxonaut/releases/download/v3.1.2/) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
 ```
 java -jar Taxonaut-3.1.2-jar-with-dependencies.jar
 ```
