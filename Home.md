@@ -1,6 +1,6 @@
-# Taxonaut: a comparative viewer of GBIF Species database
+# Taxonaut: a comparative viewer of multiple hierarchies
 # Summary
-Taxonaut is a Java application software navigating biological name usages and their hierarchies stored at GBIF using [GBIF Species API] (http://www.gbif.org/developer/species).  It provides a graphical way to compare multiple, i.e two or more, name hierarchies retrieved.  The result can be exported into an Excel format file.
+Taxonaut is a Java application software provieds graphical navigation of biological name usages in multiple, i.e. two or more,  hierarchies stored using [GBIF Species API] (http://www.gbif.org/developer/species).  Analysis result can be exported to an Excel format file.
 
 # Licence
 The software is distributed under [the Apache Licence](http://www.apache.org/licenses/LICENSE-2.0).
@@ -45,4 +45,5 @@ mvn exec:java
 ```
 or, to make executable jar file, type
 ```
-mvn package````
+mvn package
+````
