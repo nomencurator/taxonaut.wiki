@@ -4,7 +4,7 @@ Taxonaut is a Java application software provieds graphical navigation of biologi
 
 # Licence
 The software is distributed under [the Apache Licence](http://www.apache.org/licenses/LICENSE-2.0).
-Excecutable jar file contains following third party softwares:  [GBIF API client Java code](https://github.com/gbif), [Apach axis](http://axis.apache.org/axis/) including [jaxrpc](http://axis.apache.org/axis/java/jaxrpc/), [Jackson version 1](https://github.com/codehaus/jackson), [Apache POI](https://poi.apache.org/), [Google guava](https://github.com/google/guava/wiki) and [Find Bugs](http://findbugs.sourceforge.net/).  These third party softwars are copyrighted by the original authors. All but Find Bugs are licenced under the Apache Licence.  Find Bugs is licensed under  [the Lesser GNU Public License](https://www.gnu.org/licenses/lgpl.html).
+Excecutable jar file contains following third party softwares:  [GBIF API client Java code](https://github.com/gbif), [Apache axis](http://axis.apache.org/axis/) including [jaxrpc](http://axis.apache.org/axis/java/jaxrpc/), [Jackson version 1](https://github.com/codehaus/jackson), [Apache POI](https://poi.apache.org/), [Google guava](https://github.com/google/guava/wiki) and [Find Bugs](http://findbugs.sourceforge.net/).  These third party softwars are copyrighted by the original authors. All but Find Bugs are licenced under the Apache Licence.  Find Bugs is licensed under  [the Lesser GNU Public License](https://www.gnu.org/licenses/lgpl.html).
 
 # Quick start
 ## How to run Taxonaut
