@@ -4,9 +4,9 @@ Taxonaut is a Java application software navigating biological name usages and th
 
 # Quick start
 ## How to run Taxonaut
-[An executable jar file](https://github.com/jmsytow/taxonaut/releases/download/v3.1.2/Taxonaut-3.1.2-jar-with-dependencies.jar) of [current version](https://github.com/jmsytow/taxonaut/releases/download/v3.1.2/) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
+[An executable jar file](https://github.com/jmsytow/taxonaut/releases/download/v3.1.3/Taxonaut-3.1.3-jar-with-dependencies.jar) of [current version](https://github.com/jmsytow/taxonaut/releases/download/v3.1.2/) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
 ```
-java -jar Taxonaut-3.1.2-jar-with-dependencies.jar
+java -jar Taxonaut-3.1.3-jar-with-dependencies.jar
 ```
 at the directory where the jar file is.  Java Runtime Environment is a available from [download site] (https://java.com/download/), if you do not have.  It is tested with Java version 8.  Network connection to GBIF data server (api.gbif.org) is essential.
 
