@@ -4,7 +4,7 @@ Taxonaut is a Java application software navigating biological name usages and th
 
 # Quick start
 ## How to run Taxonaut
-[An executable jar file](https://github.com/jmsytow/taxonaut/releases/download/v3.1.3/Taxonaut-3.1.3-jar-with-dependencies.jar) of [current version](https://github.com/jmsytow/taxonaut/releases/download/v3.1.2/) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
+[An executable jar file](https://github.com/nomencurator/taxonaut/releases/download/v3.1.3/Taxonaut-3.1.3-jar-with-dependencies.jar) of [current version](https://github.com/nomencurator/taxonaut/releases/download/v3.1.3/) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
 ```
 java -jar Taxonaut-3.1.3-jar-with-dependencies.jar
 ```
@@ -12,7 +12,7 @@ at the directory where the jar file is.  Java Runtime Environment is a available
 
 ## Operation
 The software window has three panes of different purposes, Query pane, Result list pane and  Analysis pane.
-![Screen components of Taxonaut](https://github.com/jmsytow/taxonaut/wiki/images/Lembus_w_popup_and_caption.png)
+![Screen components of Taxonaut](https://github.com/nomencurator/taxonaut/wiki/images/Lembus_w_popup_and_caption.png)
 Size of there three panes are adjustable by dragging or clicking separators between panes.
 Auxiliary pop-up is also shown to give additional information.
 ### Query pane
@@ -23,7 +23,7 @@ Selection of multiple name usages enables the `Compare` button to compare.  Ways
 ### Analysis pane
 Analysis pane has three tabs named as "NameTree", "Hierarchies" and "Detail".  Result of single selection of result pane is displayed in "Name Tree" tab as a hierarchy of the name usage, and in "Detail" tab for detail of the name usage selected.  Placing cursor on a name in name hierarchy pop-up showing detail not only of the selected name usages but also other name usages in the hierarchy.
 The result of comparative analysis is shown as tables in tabs.
-![Comparison of hierarchies]https://github.com/jmsytow/taxonaut/wiki/images/Lembus_comparison.png)
+![Comparison of hierarchies]https://github.com/nomencurator/taxonaut/wiki/images/Lembus_comparison.png)
 Column of tables represent hierarchies compared, with "Aligner" tree used to align tree displays of hierarchies shown on the top of tables.  Each cell of table contains name (or names, in some cases), which show higher name usages of the name in the "Aligner" column's cell.
 ### Export in Excel format
 Selectiing "File" > "Export" from the menu bar on top of the window, a file selection dialog pops up.  Contents of Result list pane and Hierarchies tab in Analysis pane will be exported in separate sheets of single Excel file, either .xls or .xlsx format specified by file name extension or list of file types.
