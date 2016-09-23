@@ -9,9 +9,9 @@ Executable jar file contains following third party software libraries:  [GBIF AP
 # Quick start
 ## How to run Taxonaut
 
-[An executable jar file](https://github.com/nomencurator/taxonaut/releases/download/v3.1.4/Taxonaut-3.1.4-jar-with-dependencies.jar) of [current version](https://github.com/nomencurator/taxonaut/releases/tag/v3.1.4) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
+[An executable jar file](https://github.com/nomencurator/taxonaut/releases/download/v3.1.5/Taxonaut-3.1.5-jar-with-dependencies.jar) of [current version](https://github.com/nomencurator/taxonaut/releases/tag/v3.1.5) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
 ```
-java -jar Taxonaut-3.1.4-jar-with-dependencies.jar
+java -jar Taxonaut-3.1.5-jar-with-dependencies.jar
 ```
 at the directory where the jar file is.  Java Runtime Environment is a available from [download site] (https://java.com/download/), if you do not have.  It is tested with Java version 8.  Network connection to GBIF data server (api.gbif.org) is essential.
 
@@ -21,7 +21,7 @@ The software window has three panes of different purposes, Query pane, Result li
 Size of there three panes are adjustable by dragging or clicking separators between panes.
 Auxiliary pop-up is also shown to give additional information.
 ### Query pane
-Query pane gives a text field to enter name or names to search.  It is case sensitive.  Names can be separated by `|` for `OR` search.  Rank of name usage can be specified by the Combobox under the name filed.  There are other options, checkboxes to include basionyms, synonyms or vernacular names, or, radio button to select a query mode from exact match, fuzzy match, suggested names (forward matching), search against full text, or name usages containing given name(s).  With vernacular name option, you can specify a language to search, or, English is assumes if unspecified, as GBIF Species API designed.  Pressing `Search` button, query against GBIF data starts.  Result of the query is shown as a list of name usages in Result list pane.  
+Query pane contains two sub-panes, Name query and Local search.  Name query sub-pane gives a text field to enter name or names to search.  It is case sensitive.  Names can be separated by `|` for `OR` search.  Rank of name usage can be specified by the Combobox under the name filed.  There are other options, checkboxes to include basionyms, synonyms or vernacular names, or, radio button to select a query mode from exact match, fuzzy match, suggested names (forward matching), search against full text, or name usages containing given name(s).  With vernacular name option, you can specify a language to search, or, English is assumes if unspecified, as GBIF Species API designed.  Pressing `Search` button, query against GBIF data starts.  Result of the query is shown as a list of name usages in Result list pane.  Local search sub-pane provides name search in Hierarchies sub-pane of Analaysis pane described later.   Local search sub-pane is enabled only when Hierarchies sub-pane shows hirarchies.
 ### Result list pane
 Result pane enables detailed examination of name usages and hierarchies where they are contained.  Click a column header to sort results.  Users can select name usage(s) of interest by mouse operation.  Selection of a single name usage causes hierarchy query against GBIF data source. Height and depth of hierarchy query can be specified by either number or rank depending on users' interest.  Result of query is shown in "Name Tree" tab of Analysis pane.  
 Selection of multiple name usages enables the `Compare` button to compare.  Ways of multiple selection depend on systems; ctrl (or command in case of Mac) key + mouse button to select line by line or shift + mouse button to select in rage.  Comparison result is shown in "Hierarchies" tab in Analysis pane.  Once comparison finished, other selections can be added to the comparison by selection and pressing `Add` button.
