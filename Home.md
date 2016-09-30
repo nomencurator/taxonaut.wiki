@@ -6,6 +6,11 @@ Taxonaut is a Java application software provides graphical navigation of biologi
 The software is distributed under [the Apache Licence](http://www.apache.org/licenses/LICENSE-2.0).
 Executable jar file contains following third party software libraries:  [GBIF API client Java code](https://github.com/gbif), [Apache axis](http://axis.apache.org/axis/) including [jaxrpc](http://axis.apache.org/axis/java/jaxrpc/), [Jackson version 1](https://github.com/codehaus/jackson), [Apache POI](https://poi.apache.org/), [Google guava](https://github.com/google/guava/wiki) and [Find Bugs](http://findbugs.sourceforge.net/).  These third party software libraries are copyrighted by the original authors. All but Find Bugs are licensed under the Apache Licence.  Find Bugs is licensed under  [the Lesser GNU Public License](https://www.gnu.org/licenses/lgpl.html).
 
+# Output examples
+Examples are given in the following publication:
+Ytow N. 2016.  Taxonaut: an application software for comparative display of multiple taxonomies with a use case of GBIF Species API.  [Biodiversity Data Journal 4: e9787](http://bdj.pensoft.net/articles.php?id=9787) doi: [10.3897/BDJ.4.e9787](http://dx.doi.org/10.3897/BDJ.4.e9787).
+Plese cite the publication for the software.
+
 # Quick start
 ## How to run Taxonaut
 
