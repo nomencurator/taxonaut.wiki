@@ -8,15 +8,17 @@ Executable jar file contains following third party software libraries:  [GBIF AP
 
 # Output examples
 Examples are given in the following publication:
+
 Ytow N. 2016.  Taxonaut: an application software for comparative display of multiple taxonomies with a use case of GBIF Species API.  [Biodiversity Data Journal 4: e9787](http://bdj.pensoft.net/articles.php?id=9787) doi: [10.3897/BDJ.4.e9787](http://dx.doi.org/10.3897/BDJ.4.e9787).
+
 Plese cite the publication for the software.
 
 # Quick start
 ## How to run Taxonaut
 
-[An executable jar file](https://github.com/nomencurator/taxonaut/releases/download/v3.1.5/Taxonaut-3.1.5-jar-with-dependencies.jar) of [current version](https://github.com/nomencurator/taxonaut/releases/tag/v3.1.5) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
+[An executable jar file](https://github.com/nomencurator/taxonaut/releases/download/v3.1.6/Taxonaut-3.1.6-jar-with-dependencies.jar) of [current version](https://github.com/nomencurator/taxonaut/releases/tag/v3.1.6) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
 ```
-java -jar Taxonaut-3.1.5-jar-with-dependencies.jar
+java -jar Taxonaut-3.1.6-jar-with-dependencies.jar
 ```
 at the directory where the jar file is.  Java Runtime Environment is a available from [download site] (https://java.com/download/), if you do not have.  It is tested with Java version 8.  Network connection to GBIF data server (api.gbif.org) is essential.
 
