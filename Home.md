@@ -16,9 +16,9 @@ Plese cite the publication for the software.
 # Quick start
 ## How to run Taxonaut
 
-[An executable jar file](https://github.com/nomencurator/taxonaut/releases/download/v3.1.6/Taxonaut-3.1.6-jar-with-dependencies.jar) of [current version](https://github.com/nomencurator/taxonaut/releases/tag/v3.1.6) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
+[An executable jar file](https://github.com/nomencurator/taxonaut/releases/download/v3.1.7/Taxonaut-3.1.7-jar-with-dependencies.jar) of [current version](https://github.com/nomencurator/taxonaut/releases/tag/v3.1.7) is available.  Download the jar file and double click it, or if it does not work, execute java from the command line by typing
 ```
-java -jar Taxonaut-3.1.6-jar-with-dependencies.jar
+java -jar Taxonaut-3.1.7-jar-with-dependencies.jar
 ```
 at the directory where the jar file is.  Java Runtime Environment is a available from [download site] (https://java.com/download/), if you do not have.  It is tested with Java version 8.  Network connection to GBIF data server (api.gbif.org) is essential.
 
